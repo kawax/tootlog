@@ -25,7 +25,7 @@
         "revolution/laravel-mastodon-api": "^3.0",
         "revolution/laravel-namespaced-helpers": "^2.0",
         "revolution/socialite-mastodon": "^1.3",
-        "spatie/laravel-sitemap": "^7.2"
+        "spatie/laravel-sitemap": "^8.2"
     },
     "require-dev": {
         "fakerphp/faker": "^1.9.1",
@@ -33,9 +33,8 @@
         "laravel/pint": "^1.22",
         "mockery/mockery": "^1.5",
         "nunomaduro/collision": "^8.0",
-        "phpunit/phpunit": "^12.0",
-        "revolution/laravel-boost-copilot-cli": "^2.0",
-        "revolution/laravel-boost-phpstorm-copilot": "^2.0"
+        "phpunit/phpunit": "^13.0",
+        "revolution/laravel-boost-copilot-cli": "^2.0"
     },
     "autoload": {
         "psr-4": {

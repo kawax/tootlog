@@ -1,19 +1,19 @@
 {
     "agents": [
-        "copilot-cli",
-        "phpstorm-copilot"
+        "copilot-cli"
     ],
-    "cloud": false,
+    "cloud": true,
     "guidelines": true,
     "mcp": true,
-    "nightwatch": false,
+    "nightwatch": true,
     "packages": [
         "revolution/laravel-boost-copilot-cli",
-        "revolution/laravel-boost-phpstorm-copilot"
+        "livewire/blaze"
     ],
     "sail": false,
     "skills": [
         "infer-conventions",
+        "deploying-to-cloud",
         "fortify-development",
         "laravel-best-practices",
         "testing-best-practices",
@@ -22,6 +22,7 @@
         "socialite-development",
         "fluxui-development",
         "livewire-development",
-        "tailwindcss-development"
+        "tailwindcss-development",
+        "blaze-optimize"
     ]
 }
